@@ -54,3 +54,7 @@ En la consolidación analítica consignada en la tesina de trabajo se registran 
 ## Relación con la tesina
 
 Este repositorio funciona como complemento para la consulta de evidencias. Las interpretaciones, delimitaciones metodológicas y conclusiones válidas son las que constan en la versión académica revisada de la tesina.
+
+## Estado de publicación
+
+La estructura del repositorio y las guías de sus carpetas están inicializadas. Los archivos de evidencia se incorporarán después de comprobar que correspondan a la versión definitiva, que sean legibles y que puedan divulgarse públicamente. Por tanto, las carpetas describen el contenido previsto y no implican que todos esos materiales ya estén cargados.
