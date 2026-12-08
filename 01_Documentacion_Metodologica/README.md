@@ -1,14 +1,17 @@
 # 01. Documentación metodológica
 
-Esta carpeta está destinada a las versiones validadas de los documentos que sustentan el diseño y la aplicación del procedimiento de investigación.
+Esta carpeta reúne materiales metodológicos vinculados con el diseño y la aplicación del procedimiento de investigación.
 
-## Material previsto
+## Disponible
 
-- Instrumento V2 aprobado por el profesor.
-- Anteproyecto aprobado, en su versión exacta validada.
-- Guía de aplicación y protocolo de registro, si forman parte de la documentación aprobada.
-- Criterios operativos de admisión, exclusión y clasificación utilizados en el análisis.
+- [Guía operativa de aplicación del Instrumento V2](Guia_operativa_aplicacion_Instrumento_V2.docx). Documento complementario que organiza las nueve sesiones y la aplicación de los tres bloques a ChatGPT, Gemini y Copilot. **No reemplaza el Instrumento V2 aprobado.**
+
+## Pendiente
+
+- Copia exacta del Instrumento V2 aprobado por el profesor.
+- Copia exacta del anteproyecto aprobado.
+- Cualquier protocolo de registro o criterio de análisis que corresponda a la versión validada.
 
 ## Control de versiones
 
-Se incorporarán documentos definitivos y verificables. No se reemplazará una versión aprobada por una reconstrucción ni se mezclarán borradores con documentos validados.
+Los archivos que indiquen “preliminar”, “borrador” o que no permitan comprobar su aprobación no se publican como documentos validados. No se sustituirá una versión aprobada por una reconstrucción ni se mezclarán borradores con documentos definitivos.
