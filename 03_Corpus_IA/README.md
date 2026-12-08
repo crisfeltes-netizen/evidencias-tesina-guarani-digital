@@ -1,37 +1,41 @@
 # 03. Corpus IA
 
-Esta carpeta está destinada a conservar las evidencias del corpus producido mediante los sistemas ChatGPT, Gemini y Copilot.
+Esta carpeta reúne las evidencias metodológicas y analíticas del corpus producido mediante ChatGPT, Gemini y Copilot a través del Instrumento V2.
 
 ## Conformación
 
-- Total: **90 respuestas originales**.
-- ChatGPT: 30 respuestas.
-- Gemini: 30 respuestas.
-- Copilot: 30 respuestas.
-- Aplicación del Instrumento V2 en tres bloques y nueve sesiones independientes.
+- Respuestas a ítems: **90**.
+- ChatGPT: **30**.
+- Gemini: **30**.
+- Copilot: **30**.
+- Diseño de aplicación: **tres bloques por sistema y nueve sesiones independientes**.
+- Cada bloque contiene diez consignas.
 
-## Clasificación consolidada en la tesina de trabajo
+## Clasificación consolidada
 
 | Criterio | Incidencias |
 |---|---:|
-| R1 | 1 |
-| R2 | 9 |
-| R3 | 1 |
-| R4 | 1 |
-| OT (criterio ortotipográfico complementario) | 9 |
+| R1 — Achegety tee | 1 |
+| R2 — Muanduhe rechaukaha | 9 |
+| R3 — Ñe’ẽpehẽ tĩguáva | 1 |
+| R4 — Ñe’ẽ apo | 1 |
+| OT — criterio ortotipográfico complementario | 9 |
 | **Total** | **21** |
 
-Las 21 incidencias se distribuyen en 12 casos bajo R1–R4 y 9 observaciones OT. El criterio OT registra el uso de cursiva en préstamos no integrados; no constituye una quinta regla del Achegety.
+Las 21 incidencias se distribuyen en 12 desviaciones normativas bajo R1–R4 y 9 observaciones OT sobre el uso de cursiva en préstamos no integrados. OT no constituye una quinta regla del Achegety.
 
-Distribución registrada por sistema: Gemini 8, Copilot 6 y ChatGPT 7.
+Distribución por sistema: Gemini 8, Copilot 6 y ChatGPT 7. Este es un recuento absoluto; no representa una medida de precisión ni un ranking de calidad.
 
-Las 890 ocurrencias tokenizadas no constituyen un denominador completamente auditado; por tanto, el total de incidencias no debe presentarse como una tasa exhaustiva de error.
+El inventario comprende 890 ocurrencias tokenizadas, 437 formas literales NFC distintas y 412 formas agrupadas. Las 890 ocurrencias no constituyen un denominador completamente auditado, por lo que no se debe calcular una tasa exhaustiva de error a partir de ellas.
 
-## Archivos previstos
+## Fichas y archivos de consulta
 
-- Respuestas originales de las nueve sesiones, conservando su identificación.
-- Matriz de conciliación R1–R4.
-- Registro de incidencias OT.
-- Registro de decisiones y observaciones de análisis.
+- [Ficha metodológica del Corpus IA](Ficha_resumen_Corpus_IA.md).
+- [Inventario descriptivo de sesiones](Inventario_sesiones_Corpus_IA.csv).
+- [Distribución agregada de incidencias](Distribucion_incidencias_Corpus_IA.csv).
 
-Antes de publicar las respuestas, se comprobará que correspondan exactamente a las sesiones originales y que no contengan información personal o datos de terceros innecesarios.
+## Fuentes originales pendientes
+
+El documento fuente identificado es `Resultados V2 definitivos.docx`, que contiene las respuestas originales de los tres sistemas. Su copia binaria exacta todavía debe incorporarse y verificarse antes de publicarla. También queda pendiente la incorporación de las matrices completas de conciliación y del registro detallado de observaciones OT.
+
+Las respuestas originales deben conservarse sin modificaciones. Las matrices de análisis pueden contener formas de contraste y dictámenes, pero no deben reemplazar ni corregir la fuente original.
