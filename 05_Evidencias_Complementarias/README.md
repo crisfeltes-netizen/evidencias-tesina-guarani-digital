@@ -2,7 +2,11 @@
 
 Esta carpeta reúne materiales auxiliares que ayudan a verificar la trazabilidad del trabajo sin sustituir las matrices ni los documentos metodológicos principales.
 
-## Material posible
+## Disponible
+
+- [Estado de publicación de las evidencias](../05_Estado_de_publicacion.md): relación de materiales incorporados y documentos pendientes de verificación y carga.
+
+## Material complementario previsto
 
 - Capturas de procesos de revisión y validación.
 - Registros de auditoría y conciliación.
